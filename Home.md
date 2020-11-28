@@ -1,0 +1,1 @@
+Welcome to the McLib wiki! This is not a documentation for McLib, but rather a page for some miscellaneous documentation.
