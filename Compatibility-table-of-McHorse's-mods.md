@@ -22,7 +22,7 @@ Here is a version table of which of McHorse's mods work with which versions, rel
 |2.0.1|1.2|1.4|2.0.1|0.5|
 |2.0.2|1.2|1.4|2.0.2|0.5|
 |2.1|1.2.3|1.5|2.1|0.6|
-|2.1.1|1.2.3|1.5|2.1.1|0.6|
+|2.1.1|1.2.3|1.5|2.1.1|0.6.1|
 
 ## Incompatible (or semi-compatible) mod list
 
