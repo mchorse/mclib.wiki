@@ -1,7 +1,7 @@
 Here is a version table of which of McHorse's mods work with which versions, relative to Blockbuster.
 
 |[McLib](https://www.curseforge.com/minecraft/mc-mods/mchorses-mclib/files)|[Metamorph](https://www.curseforge.com/minecraft/mc-mods/metamorph/files)|[Aperture](https://www.curseforge.com/minecraft/mc-mods/aperture/files)|[Blockbuster](https://www.curseforge.com/minecraft/mc-mods/blockbuster/files)|[Emoticons](https://www.curseforge.com/minecraft/mc-mods/emoticons/files)|[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon-morph/files)|
-|-----|---------|--------|-----------|---------|
+|-----|---------|--------|-----------|---------|---------|
 |`-`|`-`|`-`|1.4.6 or lower|`-`|`-`|
 |`-`|1.1.1|`-`|1.4.7|`-`|`-`|
 |`-`|1.1.3|`-`|1.4.8|`-`|`-`|
