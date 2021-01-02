@@ -35,3 +35,4 @@ Here are also some known list of incompatible mods (not necessarily that crash, 
 * Tropicraft — makes you slide on the ground when morphed. It's possible to fix that by disabling swimming hitbox option in mod's mod options (it's possibly fixed in newer versions)
 * MorePlayerModels — when morphed, the screen shakes. It's possible to fix that by enabling option **Disable POV** in Metamorph (Ctrl + 0 in the world > Metamorph)
 * Techguns — this mod crashes when any morph picker menu, there is nothing I can do
+* Real Trains Mod — this breaks the GUIs after entering the model editor for some reason
