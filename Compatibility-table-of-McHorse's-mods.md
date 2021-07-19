@@ -1,33 +1,33 @@
 Here is a version table of which of McHorse's mods work with which versions, relative to Blockbuster. For your information, `-` means that there is most likely no compatible version of the mod either due to the mod was made more recently, or just doesn't work.
 
-|[McLib](https://www.curseforge.com/minecraft/mc-mods/mchorses-mclib/files)|[Metamorph](https://www.curseforge.com/minecraft/mc-mods/metamorph/files)|[Aperture](https://www.curseforge.com/minecraft/mc-mods/aperture/files)|[Blockbuster](https://www.curseforge.com/minecraft/mc-mods/blockbuster/files)|[Emoticons](https://www.curseforge.com/minecraft/mc-mods/emoticons/files)|[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon-morph/files)|
-|-----|---------|--------|-----------|---------|---------|
-|`N/A`|`N/A`|`N/A`|1.4.6 or lower|`N/A`|`N/A`|
-|`N/A`|1.1.1|`N/A`|1.4.7|`N/A`|`N/A`|
-|`N/A`|1.1.3|`N/A`|1.4.8|`N/A`|`N/A`|
-|`N/A`|1.1.4|1.0.1|1.4.9|`N/A`|`N/A`|
-|`N/A`|1.1.4|1.0.1|1.4.10|`N/A`|`N/A`|
-|`N/A`|1.1.6|1.1.1|1.5|`N/A`|`N/A`|
-|`N/A`|1.1.6|1.1.1|1.5.1|`N/A`|`N/A`|
-|1.0|1.1.7|1.2|1.5.3|`N/A`|`N/A`|
-|1.0|1.1.7|1.2|1.5.3|`N/A`|`N/A`|
-|1.0.1|1.1.8|1.3.1|1.6|0.3|`N/A`|
-|1.0.3|1.1.9|1.3.1|1.6.1|0.3|`N/A`|
-|1.0.4|1.1.10|1.3.3|1.6.2|0.4|`N/A`|
-|1.0.4|1.1.10|1.3.5|1.6.3|0.4|`N/A`|
-|1.0.4|1.1.10|1.3.5|1.6.4|0.4.1|`N/A`|
-|1.0.4|1.1.10|1.3.5|1.6.5|0.4.1|`N/A`|
-|1.0.4|1.1.10|1.3.5|1.6.6|0.4.1|`N/A`|
-|2.0|1.2|1.4|2.0|0.5|`N/A`|
-|2.0.1|1.2|1.4|2.0.1|0.5|`N/A`|
-|2.0.2|1.2|1.4|2.0.2|0.5|`N/A`|
-|2.1|1.2.3|1.5|2.1|0.6|`N/A`|
-|2.1.1|1.2.3|1.5|2.1.1|0.6.1|`N/A`|
-|2.1.2|1.2.4|1.5|2.1.1|0.6.2|1.0.1|
-|2.2|1.2.5|1.5.1|2.2|0.7|1.0.2|
-|2.2.1|1.2.6|1.5.2|2.2.1|0.7|1.0.2|
-|2.2.2|1.2.6|1.5.2|2.2.2|0.7|1.0.2|
-|2.3|1.2.7|1.6|2.3|1.0|1.0.3|
+|[McLib](https://www.curseforge.com/minecraft/mc-mods/mchorses-mclib/files)|[Metamorph](https://www.curseforge.com/minecraft/mc-mods/metamorph/files)|[Aperture](https://www.curseforge.com/minecraft/mc-mods/aperture/files)|[Blockbuster](https://www.curseforge.com/minecraft/mc-mods/blockbuster/files)|[Emoticons](https://www.curseforge.com/minecraft/mc-mods/emoticons/files)|[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon-morph/files)|[Mappet](https://www.curseforge.com/minecraft/mc-mods/mappet/files)|
+|-----|---------|--------|-----------|---------|---------|---------|
+|`N/A`|`N/A`|`N/A`|1.4.6 or lower|`N/A`|`N/A`|`N/A`|
+|`N/A`|1.1.1|`N/A`|1.4.7|`N/A`|`N/A`|`N/A`|
+|`N/A`|1.1.3|`N/A`|1.4.8|`N/A`|`N/A`|`N/A`|
+|`N/A`|1.1.4|1.0.1|1.4.9|`N/A`|`N/A`|`N/A`|
+|`N/A`|1.1.4|1.0.1|1.4.10|`N/A`|`N/A`|`N/A`|
+|`N/A`|1.1.6|1.1.1|1.5|`N/A`|`N/A`|`N/A`|
+|`N/A`|1.1.6|1.1.1|1.5.1|`N/A`|`N/A`|`N/A`|
+|1.0|1.1.7|1.2|1.5.3|`N/A`|`N/A`|`N/A`|
+|1.0|1.1.7|1.2|1.5.3|`N/A`|`N/A`|`N/A`|
+|1.0.1|1.1.8|1.3.1|1.6|0.3|`N/A`|`N/A`|
+|1.0.3|1.1.9|1.3.1|1.6.1|0.3|`N/A`|`N/A`|
+|1.0.4|1.1.10|1.3.3|1.6.2|0.4|`N/A`|`N/A`|
+|1.0.4|1.1.10|1.3.5|1.6.3|0.4|`N/A`|`N/A`|
+|1.0.4|1.1.10|1.3.5|1.6.4|0.4.1|`N/A`|`N/A`|
+|1.0.4|1.1.10|1.3.5|1.6.5|0.4.1|`N/A`|`N/A`|
+|1.0.4|1.1.10|1.3.5|1.6.6|0.4.1|`N/A`|`N/A`|
+|2.0|1.2|1.4|2.0|0.5|`N/A`|`N/A`|
+|2.0.1|1.2|1.4|2.0.1|0.5|`N/A`|`N/A`|
+|2.0.2|1.2|1.4|2.0.2|0.5|`N/A`|`N/A`|
+|2.1|1.2.3|1.5|2.1|0.6|`N/A`|`N/A`|
+|2.1.1|1.2.3|1.5|2.1.1|0.6.1|`N/A`|`N/A`|
+|2.1.2|1.2.4|1.5|2.1.1|0.6.2|1.0.1|`N/A`|
+|2.2|1.2.5|1.5.1|2.2|0.7|1.0.2|`N/A`|
+|2.2.1|1.2.6|1.5.2|2.2.1|0.7|1.0.2|`N/A`|
+|2.2.2|1.2.6|1.5.2|2.2.2|0.7|1.0.2|`N/A`|
+|2.3|1.2.7|1.6|2.3|1.0|1.0.3|0.1-alpha|
 
 ## Incompatible (or semi-compatible) mod list
 
