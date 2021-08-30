@@ -1,4 +1,4 @@
-Here is a version table of which of McHorse's mods work with which versions, relative to Blockbuster. For your information, `-` means that there is most likely no compatible version of the mod either due to the mod was made more recently, or just doesn't work.
+Here is a version table of which of McHorse's mods work with which versions, relative to Blockbuster. For your information, `N/A` means that there is most likely no compatible version of the mod either due to the mod was made more recently, or just doesn't work.
 
 |[McLib](https://www.curseforge.com/minecraft/mc-mods/mchorses-mclib/files)|[Metamorph](https://www.curseforge.com/minecraft/mc-mods/metamorph/files)|[Aperture](https://www.curseforge.com/minecraft/mc-mods/aperture/files)|[Blockbuster](https://www.curseforge.com/minecraft/mc-mods/blockbuster/files)|[Emoticons](https://www.curseforge.com/minecraft/mc-mods/emoticons/files)|[Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon-morph/files)|[Mappet](https://www.curseforge.com/minecraft/mc-mods/mappet/files)|
 |-----|---------|--------|-----------|---------|---------|---------|
