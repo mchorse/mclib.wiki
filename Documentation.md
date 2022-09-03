@@ -1,6 +1,6 @@
 # Unfinished
 
-**The documentation of the most important parts of the Blockbuster Mod code.**
+**The documentation of the most important parts of the McLib Mod code.**
 
 
 ***
