@@ -49,3 +49,4 @@ Here are also some known list of incompatible mods (not necessarily that crash, 
 * Real Trains Mod — this mod breaks the GUIs after entering the model editor for some reason
 * Nuclear Tech Mod Reloaded (at least with `hbm-1.3.7.1a.jar`) — this mod breaks morph rendering in the world for some reason
 * Aqua Acrobatics — this mod causes some minor bugs with restoring hitboxes/eye height to original size when demorphing
+* Dynamic Surroundings - could cause graphical issues for some users
